@@ -1,0 +1,8 @@
+{
+  "name": "medical-pdf-chunker",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "pdfjs-dist": "^5.5.207"
+  }
+}
